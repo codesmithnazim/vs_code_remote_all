@@ -1,4 +1,5 @@
 #include <iostream>
+#include <math.h>
 #include <vector>
 #include <algorithm>
 using namespace std;
@@ -27,5 +28,8 @@ int main()
             // cout<< ;
         }
         cout << endl;
+        cout<< "max element in nums : " << *max_element(nums.begin(), nums.end())<<endl;
+        cout<< min(12312,12);
+        round()
     }
 }
